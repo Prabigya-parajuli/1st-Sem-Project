@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>FlavorFusion - Delicious Recipes for Every Occasion</title>
+    <meta name="description" content="Discover easy and delicious recipes for every occasion. From quick weeknight dinners to impressive desserts, FlavorFusion has got you covered.">
+    <meta name="keywords" content="recipes, cooking, food blog, easy recipes, healthy recipes, desserts">
+    <meta name="author" content="FlavorFusion Team">
+    
+    <!-- Open Graph Tags for Social Media -->
+    <meta property="og:title" content="FlavorFusion - Delicious Recipes">
+    <meta property="og:description" content="Discover easy and delicious recipes for every occasion.">
+    <meta property="og:type" content="website">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.flavorfusion.com/">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-utensils"></i> FlavorFusion
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="recipes.html" class="nav-link">Recipes</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+            </ul>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Discover Delicious Recipes</h1>
+            <p>From quick meals to gourmet delights - explore our curated collection</p>
+            <a href="recipes.html" class="cta-button">Browse Recipes</a>
+        </div>
+    </header>
+
+    <!-- Featured Recipes Section -->
+    <main>
+        <section class="featured-section">
+            <h2>Featured Recipes</h2>
+            <div class="recipe-grid">
+                <!-- Recipe Card 1 -->
+                <article class="recipe-card">
+                    <img src="images/recipe1.jpg" alt="Creamy Garlic Parmesan Pasta" loading="lazy">
+                    <div class="recipe-content">
+                        <h3>Creamy Garlic Parmesan Pasta</h3>
+                        <p class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 25 mins</span>
+                            <span><i class="fas fa-users"></i> 4 servings</span>
+                        </p>
+                        <p class="recipe-description">A rich and creamy pasta dish perfect for weeknight dinners.</p>
+                        <button class="recipe-btn" onclick="viewRecipe('pasta')">View Recipe</button>
+                    </div>
+                </article>
+
+                <!-- Recipe Card 2 -->
+                <article class="recipe-card">
+                    <img src="images/recipe2.jpg" alt="Grilled Salmon with Vegetables" loading="lazy">
+                    <div class="recipe-content">
+                        <h3>Grilled Salmon with Vegetables</h3>
+                        <p class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 30 mins</span>
+                            <span><i class="fas fa-users"></i> 2 servings</span>
+                        </p>
+                        <p class="recipe-description">Healthy and flavorful salmon with perfectly grilled vegetables.</p>
+                        <button class="recipe-btn" onclick="viewRecipe('salmon')">View Recipe</button>
+                    </div>
+                </article>
+
+                <!-- Recipe Card 3 -->
+                <article class="recipe-card">
+                    <img src="images/recipe3.jpg" alt="Chocolate Lava Cake" loading="lazy">
+                    <div class="recipe-content">
+                        <h3>Chocolate Lava Cake</h3>
+                        <p class="recipe-meta">
+                            <span><i class="fas fa-clock"></i> 20 mins</span>
+                            <span><i class="fas fa-users"></i> 6 servings</span>
+                        </p>
+                        <p class="recipe-description">Decadent chocolate cake with a gooey molten center.</p>
+                        <button class="recipe-btn" onclick="viewRecipe('cake')">View Recipe</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section">
+            <div class="newsletter-content">
+                <h2>Get New Recipes Weekly</h2>
+                <p>Subscribe to our newsletter and never miss a delicious recipe!</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p class="form-message" id="form-message"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-utensils"></i> FlavorFusion</h3>
+                <p>Making cooking easy and enjoyable for everyone.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipes.html">Recipes</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FlavorFusion. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
